@@ -1,0 +1,5 @@
+Data Retention and Privacy Procedure
+Customer records must be retained for 7 years after the end of the customer relationship.
+Access to customer personal data requires approval from the data protection officer.
+Personal data must be encrypted at rest and in transit.
+Data subject access requests must be answered within 30 days.

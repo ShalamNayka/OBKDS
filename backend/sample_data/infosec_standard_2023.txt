@@ -1,0 +1,8 @@
+Information Security Standard
+Passwords
+Passwords must be at least 8 characters long.
+Passwords must be changed every 90 days.
+Authentication
+Multi-factor authentication is optional for internal tools.
+Incident reporting
+Security incidents must be reported to the IT helpdesk within 24 hours.

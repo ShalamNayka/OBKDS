@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+backend/uploads/
+backend/.env
+*.db
+
+# Node
+node_modules/
+frontend/dist/
+coverage/
+
+# Misc
+.env
+.DS_Store

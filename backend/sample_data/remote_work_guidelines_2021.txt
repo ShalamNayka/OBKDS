@@ -1,0 +1,7 @@
+Remote Work Guidelines
+Eligibility
+Employees may work remotely up to 5 days per week with manager approval.
+The temporary home office allowance of $300 is valid until December 31, 2022.
+VPN access
+The VPN setup procedure described in this section is deprecated and will be replaced by the new zero-trust access portal.
+Employees must connect through the corporate VPN when working remotely.

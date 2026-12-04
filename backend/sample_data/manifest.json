@@ -1,0 +1,13 @@
+[
+  {"file": "refund_policy_2023.txt", "title": "Customer Refund Policy 2023", "department": "Customer Service", "category": "Policy", "version": "1.0", "effective_date": "2023-01-15", "owner": "manager@obkds.com"},
+  {"file": "customer_support_faq.txt", "title": "Customer Support FAQ", "department": "Customer Service", "category": "FAQ", "version": "1.3", "effective_date": "2024-02-10", "owner": "analyst@obkds.com"},
+  {"file": "refund_policy_2025.txt", "title": "Customer Refund Policy 2025", "department": "Customer Service", "category": "Policy", "version": "2.0", "effective_date": "2025-04-01", "owner": "manager@obkds.com"},
+  {"file": "travel_expense_policy_2022.txt", "title": "Travel and Expense Policy 2022", "department": "Finance", "category": "Policy", "version": "3.1", "effective_date": "2022-06-01", "owner": "admin@obkds.com"},
+  {"file": "onboarding_training_guide.txt", "title": "Employee Onboarding Training Guide", "department": "Human Resources", "category": "Training", "version": "1.0", "effective_date": "2024-03-01", "owner": "analyst@obkds.com"},
+  {"file": "travel_expense_policy_2025.txt", "title": "Travel and Expense Policy 2025", "department": "Finance", "category": "Policy", "version": "4.0", "effective_date": "2025-01-01", "owner": "admin@obkds.com"},
+  {"file": "remote_work_guidelines_2021.txt", "title": "Remote Work Guidelines 2021", "department": "Human Resources", "category": "Guideline", "version": "1.0", "effective_date": "2021-03-01", "owner": "manager@obkds.com"},
+  {"file": "employee_handbook_2025.txt", "title": "Employee Handbook 2025", "department": "Human Resources", "category": "Handbook", "version": "5.0", "effective_date": "2025-06-01", "owner": "manager@obkds.com"},
+  {"file": "infosec_standard_2023.txt", "title": "Information Security Standard 2023", "department": "IT Security", "category": "Standard", "version": "2.0", "effective_date": "2023-05-01", "owner": "admin@obkds.com"},
+  {"file": "infosec_standard_2025.txt", "title": "Information Security Standard 2025", "department": "IT Security", "category": "Standard", "version": "3.0", "effective_date": "2025-08-01", "owner": "admin@obkds.com"},
+  {"file": "data_retention_procedure.txt", "title": "Data Retention and Privacy Procedure", "department": "Compliance", "category": "Procedure", "version": "1.2", "effective_date": "2025-09-01", "owner": "admin@obkds.com"}
+]
